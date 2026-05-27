@@ -1,0 +1,95 @@
+topics:
+  - vulnerability
+  - threat_intelligence
+  - malware_analysis
+  - incident_response
+  - digital_forensics
+  - secure_coding
+  - application_security
+  - cloud_security
+  - network_security
+  - identity_access
+  - detection_engineering
+  - security_tools
+  - exploit_writeup
+  - offensive_security
+  - ctf_training
+  - compliance_policy
+  - cryptography_security
+  - general_cybersecurity
+
+recall_keywords:
+  vulnerability:
+    - cve
+    - cwe
+    - cvss
+    - vulnerability
+    - security advisory
+    - remote code execution
+    - privilege escalation
+    - buffer overflow
+    - patch tuesday
+  threat_intelligence:
+    - threat actor
+    - campaign
+    - intrusion set
+    - indicator of compromise
+    - ioc
+    - command and control
+    - c2
+    - mitre att&ck
+    - tactic
+    - technique
+  malware_analysis:
+    - malware
+    - ransomware
+    - trojan
+    - loader
+    - backdoor
+    - botnet
+    - yara
+    - unpacking
+    - reverse engineering
+  defensive_operations:
+    - incident response
+    - dfir
+    - forensics
+    - detection rule
+    - sigma
+    - snort
+    - suricata
+    - endpoint detection
+    - siem
+  offensive_security:
+    - exploit
+    - payload
+    - penetration testing
+    - red team
+    - metasploit
+    - burp suite
+    - kali linux
+    - nmap
+  secure_coding:
+    - secure coding
+    - code audit
+    - static analysis
+    - dependency vulnerability
+    - supply chain security
+    - software composition analysis
+
+hard_negative_phrases:
+  - social security
+  - food security
+  - job security
+  - physical security
+  - national security
+  - financial security
+  - security deposit
+  - security guard
+  - homeland security
+  - security camera
+  - airport security
+  - physical safety
+  - public safety
+  - ai safety
+  - safety policy

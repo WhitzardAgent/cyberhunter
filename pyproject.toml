@@ -1,0 +1,46 @@
+[project]
+name = "cyberhunter"
+version = "0.1.0"
+description = "Industrial pipeline for mining English cybersecurity CPT data from local Nemotron-CC-v2 using an existing cyber corpus as seed."
+requires-python = ">=3.10"
+dependencies = [
+  "typer>=0.12.0",
+  "pydantic>=2.0.0",
+  "pyyaml>=6.0.0",
+  "rich>=13.0.0",
+  "polars>=0.20.0",
+  "pyarrow>=14.0.0",
+  "orjson>=3.9.0",
+  "zstandard>=0.22.0",
+  "scikit-learn>=1.3.0",
+  "joblib>=1.3.0",
+  "numpy>=1.24.0",
+  "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+ml = [
+  "torch",
+  "transformers>=4.40.0",
+  "datasets>=2.18.0",
+  "accelerate>=0.28.0",
+  "evaluate>=0.4.0",
+  "sentence-transformers>=2.6.0",
+]
+dedup = [
+  "datasketch>=1.6.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.4.0",
+]
+
+[project.scripts]
+cyberhunter = "cyberhunter.cli:app"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,9 @@
+paths:
+  cyber_cpt_data_root: /path/to/cyber_cpt/data
+  nemotron_v1_root: /path/to/nemotron-cc-v2/v1
+  output_root: /path/to/cyberhunter/output
+
+runtime:
+  seed: 42
+  num_workers: 8
+  log_level: INFO

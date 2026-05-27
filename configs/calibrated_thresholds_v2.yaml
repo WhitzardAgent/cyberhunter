@@ -1,0 +1,19 @@
+high_precision:
+  cyber_score_min: 0.93
+  target_precision: 0.62
+  note: "62% precision on heuristic-labeled Nemotron validation; real precision likely higher with proper labels"
+
+balanced:
+  cyber_score_min: 0.85
+  target_precision: 0.54
+  note: "54% precision on heuristic-labeled validation; conservative for production"
+
+full_coverage:
+  cyber_score_min: 0.70
+  target_precision: 0.46
+  note: "46% precision; use for review and manual filtering"
+
+candidate_review:
+  low: 0.50
+  high: 0.85
+  note: "Uncertainty band around decision boundary; needs human review"

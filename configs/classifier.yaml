@@ -1,0 +1,38 @@
+paths:
+  cyber_cpt_data_root: /path/to/cyber_cpt/data
+  nemotron_v1_root: /path/to/nemotron-cc-v2/v1
+  output_root: /path/to/cyberhunter/output
+
+sampling:
+  max_positive_docs: 50000
+  max_negative_random_docs: 200000
+  max_negative_hard_docs: 100000
+  train_valid_split: 0.1
+  seed: 42
+
+mvp_classifier:
+  backend: tfidf_logreg
+  max_chars_per_doc: 6000
+  class_weight: balanced
+  word_tfidf:
+    analyzer: word
+    ngram_range: [1, 2]
+    max_features: 300000
+    min_df: 2
+    max_df: 0.95
+  char_tfidf:
+    analyzer: char_wb
+    ngram_range: [3, 5]
+    max_features: 300000
+    min_df: 2
+  logreg:
+    class_weight: balanced
+    max_iter: 2000
+    n_jobs: -1
+
+metrics:
+  - precision
+  - recall
+  - f1
+  - roc_auc
+  - pr_auc

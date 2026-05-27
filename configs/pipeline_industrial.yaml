@@ -1,0 +1,80 @@
+paths:
+  cyber_cpt_data_root: /path/to/cyber_cpt/data
+  nemotron_v1_root: /path/to/nemotron-cc-v2/v1
+  output_root: /path/to/cyberhunter/output
+
+runtime:
+  num_workers: 44
+  max_workers_hard_limit: 44
+  reserve_cpus: 8
+  batch_size: 4096
+  candidate_batch_size: 8192
+  worker_chunk_size: 2048
+  small_batch_size: 1024
+  shard_size_docs: 100000
+  max_chars_per_doc: 3000
+  parquet_compression: zstd
+  max_memory_gb: 420
+  dry_run: false
+  resume: true
+  scoring_backend: file_parallel_sklearn
+  seed: 42
+  log_level: INFO
+
+pipeline:
+  version: cyberhunter_v1
+  language: en
+  max_docs: null
+  resume: true
+
+recall:
+  enabled: true
+  min_keyword_count: 2
+  allow_single_high_value_phrase: true
+  min_lexical_score_for_classifier: 3
+  allow_domain_file: configs/domain_allowlist.txt
+  block_domain_file: configs/domain_blocklist.txt
+
+threshold_profiles:
+  high_precision:
+    cyber_score_min: 0.93
+  balanced:
+    cyber_score_min: 0.78
+  full_coverage:
+    cyber_score_min: 0.50
+
+quality:
+  min_chars: 800
+  max_chars: 120000
+  min_alpha_ratio: 0.35
+  max_repeated_line_ratio: 0.30
+  topic_overrides:
+    detection_engineering:
+      min_alpha_ratio: 0.20
+    security_tools:
+      min_alpha_ratio: 0.20
+    secure_coding:
+      min_alpha_ratio: 0.20
+
+dedup:
+  exact: true
+  url_canonicalization: true
+  minhash:
+    enabled: true
+    threshold: 0.85
+    shingle_size: 5
+    num_perm: 128
+
+calibration:
+  per_bin: 300
+  score_bins:
+    - [0.00, 0.05]
+    - [0.05, 0.10]
+    - [0.10, 0.20]
+    - [0.20, 0.40]
+    - [0.40, 0.60]
+    - [0.60, 0.75]
+    - [0.75, 0.85]
+    - [0.85, 0.93]
+    - [0.93, 0.97]
+    - [0.97, 1.00]

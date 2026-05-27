@@ -1,0 +1,13 @@
+mitre.org
+cisa.gov
+nist.gov
+owasp.org
+sans.org
+microsoft.com
+cloudflare.com
+mandiant.com
+unit42.paloaltonetworks.com
+elastic.co
+splunk.com
+kali.org
+rapid7.com

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data (local paths only, not tracked)
+*.parquet
+*.joblib
+*.bin
+*.pkl
+*.csv
+*.zst
+
+# Secrets and API keys
+api_info.md
+
+# Internal task docs (not for public repo)
+main_task.md
+prompts/
+
+# Local config with paths
+configs/local_*.yaml
+
+# Output directories (data lives on shared storage)
+output/
+data/
+
+# Claude Code session files
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (generated, not source)
+reports/profiles/*.json
+
+# Progress logs (internal)
+progress/
